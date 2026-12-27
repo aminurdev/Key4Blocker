@@ -12,7 +12,7 @@ A lightweight, 100% native Windows desktop utility (pure Win32 C++, ~236 KB, zer
 - **Zero Dependencies**: Statically linked Win32 C++ executable using only built-in Windows system DLLs — no .NET, Python, or installer required.
 
 ## Download & Usage
-1. Download `Key4Blocker.exe` from [Releases](../../releases) or `dist/Key4Blocker.exe`.
+1. Download [`Key4Blocker.exe`](https://github.com/aminurdev/Key4Blocker/raw/main/dist/Key4Blocker.exe) directly (or find it in `dist/Key4Blocker.exe`).
 2. Move `Key4Blocker.exe` to a permanent folder (e.g., `C:\Tools\Key4Blocker\Key4Blocker.exe`).
 3. Double-click `Key4Blocker.exe` — `'4'` key blocking starts immediately.
 4. Check **Start automatically when Windows starts**, click **Apply**, then click **Hide to Tray**.
